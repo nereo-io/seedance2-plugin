@@ -1,15 +1,27 @@
 # Seedance 2 plugin for Claude, Claude Code, Codex and Cursor
 
+[![Seedance 2 MCP connector](https://glama.ai/mcp/connectors/net.seedance2/seedance2/badges/score.svg)](https://glama.ai/mcp/connectors/net.seedance2/seedance2)
+
 Make **Seedance 2.5** and **Seedance 2.0** videos, and AI images, from inside your AI assistant. The plugin connects your assistant to the [Seedance 2](https://www.seedance2.net) MCP server and adds skills that know how to prompt Seedance, quote credit prices and deliver the finished clip in the chat.
+
+**Fastest way, in Claude:** Settings → Connectors → Add custom connector → paste `https://www.seedance2.net/mcp` → Connect and sign in. Connecting is free, there is no API key, and new accounts get 6 free credits. Then ask Claude for a video. Setup for every client: https://www.seedance2.net/plugin
 
 - Text to video, image to video (first and last frame) and reference to video (images, video, audio)
 - Seedance 2.5 clips up to 30 s, Seedance 2.0 up to 15 s, up to 1080p, optional generated audio
 - Other models on the same credit balance: Veo 3.1, Kling, Wan, MiniMax, Gemini Omni, Nano Banana, GPT Image, Seedream
-- No API key: sign in with a Seedance 2 account (new accounts get free credits)
+- No API key: sign in with a Seedance 2 account
 
 ## Install
 
 **Claude Code**
+
+Just the MCP server, one line:
+
+```
+claude mcp add --transport http seedance2 https://www.seedance2.net/mcp
+```
+
+Or the full plugin with skills:
 
 ```
 /plugin marketplace add nereo-io/seedance2-plugin
