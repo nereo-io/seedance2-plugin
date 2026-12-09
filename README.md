@@ -11,6 +11,20 @@ Make **Seedance 2.5** and **Seedance 2.0** videos, and AI images, from inside yo
 - Other models on the same credit balance: Veo 3.1, Kling, Wan, MiniMax, Gemini Omni, Nano Banana, GPT Image, Seedream
 - No API key: sign in with a Seedance 2 account
 
+## Use Seedance 2.5 in Claude Code
+
+1. Add the server: `claude mcp add --transport http seedance2 https://www.seedance2.net/mcp`
+2. Run `/mcp`, pick `seedance2` and sign in (new accounts get 6 free credits).
+3. Ask for a clip, for example: "Make a 10-second Seedance 2.5 video of a paper boat in a rain gutter, low angle, rain sound, 9:16."
+
+Claude Code quotes the credit price, calls `generate_video`, waits for the render and gives you the MP4 link. Guide: https://www.seedance2.net/claude-code/seedance-2-5
+
+## How to use Seedance 2.5 in Claude
+
+In Claude on the web, desktop or mobile: Settings → Connectors → Add custom connector, name `Seedance 2`, URL `https://www.seedance2.net/mcp`, Connect and sign in. Then ask for a video in any chat. Guide: https://www.seedance2.net/claude/seedance-2-5
+
+**Can Claude make videos?** Not on its own: Claude has no video model. With this connector it can make real video clips with sound using Seedance 2.5, Seedance 2.0, Veo 3.1, Kling 4.0 and other models. More: https://www.seedance2.net/help/can-claude-make-videos
+
 ## Install
 
 **Claude Code**
