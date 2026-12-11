@@ -1,4 +1,4 @@
-# Seedance 2 plugin for Claude, Claude Code, Codex and Cursor
+# Seedance 2.5 for Claude Code, Claude and ChatGPT: MCP server and plugin
 
 [![Seedance 2 MCP connector](https://glama.ai/mcp/connectors/net.seedance2/seedance2/badges/score.svg)](https://glama.ai/mcp/connectors/net.seedance2/seedance2)
 
@@ -19,11 +19,28 @@ Make **Seedance 2.5** and **Seedance 2.0** videos, and AI images, from inside yo
 
 Claude Code quotes the credit price, calls `generate_video`, waits for the render and gives you the MP4 link. Guide: https://www.seedance2.net/claude-code/seedance-2-5
 
+## How to use Seedance in ChatGPT
+
+1. In ChatGPT, create a connector named `Seedance 2` with the URL `https://www.seedance2.net/mcp`. Where the menu sits depends on your plan; screens for each plan: https://www.seedance2.net/plugin
+2. Sign in with your Seedance 2 account and approve the connection (new accounts get 6 free credits, no card).
+3. In a new chat, turn the Seedance 2 connector on and ask for a video.
+
+Guide: https://www.seedance2.net/chatgpt/seedance-2-5
+
 ## How to use Seedance 2.5 in Claude
 
 In Claude on the web, desktop or mobile: Settings → Connectors → Add custom connector, name `Seedance 2`, URL `https://www.seedance2.net/mcp`, Connect and sign in. Then ask for a video in any chat. Guide: https://www.seedance2.net/claude/seedance-2-5
 
 **Can Claude make videos?** Not on its own: Claude has no video model. With this connector it can make real video clips with sound using Seedance 2.5, Seedance 2.0, Veo 3.1, Kling 4.0 and other models. More: https://www.seedance2.net/help/can-claude-make-videos
+
+## Guides
+
+- [How to use Seedance in ChatGPT and Claude](https://www.seedance2.net/help/how-to-use-seedance-in-chatgpt-and-claude): model choice, setup, prompts, credit prices
+- [Seedance 2.5 in Claude Code](https://www.seedance2.net/claude-code/seedance-2-5)
+- [Seedance 2.5 in Claude](https://www.seedance2.net/claude/seedance-2-5)
+- [Seedance 2.5 in ChatGPT](https://www.seedance2.net/chatgpt/seedance-2-5)
+- [Seedance MCP server](https://www.seedance2.net/seedance-mcp)
+- [Can Claude make videos?](https://www.seedance2.net/help/can-claude-make-videos)
 
 ## Install
 
